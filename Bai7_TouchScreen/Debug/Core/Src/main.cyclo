@@ -1,0 +1,13 @@
+../Core/Src/main.c:107:5:main	4
+../Core/Src/main.c:175:6:SystemClock_Config	3
+../Core/Src/main.c:216:6:system_init	1
+../Core/Src/main.c:226:6:test_LedDebug	2
+../Core/Src/main.c:233:9:isButtonClear	6
+../Core/Src/main.c:238:9:isButtonStart	6
+../Core/Src/main.c:243:9:isButtonUp	6
+../Core/Src/main.c:248:9:isButtonDown	6
+../Core/Src/main.c:253:9:isButtonLeft	6
+../Core/Src/main.c:258:9:isButtonRight	6
+../Core/Src/main.c:263:6:generate_random	1
+../Core/Src/main.c:268:6:touchProcess	46
+../Core/Src/main.c:458:6:Error_Handler	1
